@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 510｜Ben-Day Cutout Collage: keeps the photo above and makes a warm-white pop mixed-media collage below. Cuts the subject into a monochrome Ben-Day dot cutout grafted with a hand-painted prop, colliding with dry oil pastel, thin watercolour washes and doodles across a left polka-dot frame and offset right vertical-stripe block; the cutout straddles the seam to the right with edge motifs and even margins. Photo-driven high-key pastels, black-white contrast and vivid accents stay clean and playful; a chunky black oil-pastel scrapbook title in the left white window names an object, action or place, any language, simplified Chinese when used, no reflections. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-510 or asks for a Ben-Day cutout, pop mixed-media collage or scrapbook poster from a photo.",
+  "short_description": "点阵抠像拼贴：把照片主体抠成黑白点阵剪贴并嫁接手绘小物，在暖白底上撞进圆点框、竖纹块与油画棒涂鸦",
+  "zh-CN": {
+    "name": "点阵抠像拼贴",
+    "tagline": "把照片主体抠成黑白点阵剪贴并嫁接手绘小物，撞进暖白底上的粉彩拼贴与手账大字。",
+    "look": "上半留着原照片的真实摄影风貌，拍摄时的主体、光线和现场都保持原样。下半换作暖白底色上的波普混媒拼贴，把照片主体提炼出来、干净抠离背景并嫁接手绘小物；黑白摄影点阵剪贴、油画棒干擦与水彩薄染叠在一起，让去色抠像和涂鸦在色块上碰撞显形，色相跟着照片走，黑白定住明暗骨架，高调粉彩铺底再点缀高纯鲜亮色，洁净通透，显得轻盈、明快又俏皮。版面采用左圆点框中框配右错位细笔竖纹长块的非对称骨架，重心落在跨缝偏右的主体上，边角散点小形做配重；下半密而有序，图文与留白大致相当，各边都留出清楚匀齐的页边距，图文都不碰画边。左侧白窗里居中排着手账随手记式的粗笔大字标题来平衡画面，取自照片里的具体物件、动作或地点，用同一支黑色油画棒写成，文字不限语种，用到中文时一律写简体、不写感悟，透出童趣灵动的手作气息。",
+    "traits": [
+      "黑白点阵摄影抠像",
+      "嫁接手绘小物与涂鸦",
+      "油画棒干擦与水彩薄染",
+      "左圆点框与右竖纹长块",
+      "暖白底高调粉彩与鲜亮点缀",
+      "左窗黑色油画棒手账大字"
+    ],
+    "good": [
+      "轮廓清楚、容易抠离背景并嫁接手绘小物的单个物件或食物：玩具机器人、棒棒糖、菊花、甜甜圈",
+      "姿态生动、转成黑白点阵剪贴后依然好认的人物和宠物：被捏着耳朵的小狗、捧着爱心的人、打哈欠的小猫",
+      "能提炼出具体物件、动作或地点标题的明快日常场景：海边放风筝、蓝天下的旋转飞椅、墙边的红单车",
+      "颜色鲜活、自带清亮色相的照片，背景杂乱或平淡也无妨，环境会被抠掉换成暖白底粉彩拼贴"
+    ],
+    "poor": [
+      "没有清楚核心主体的宽阔雾景、复杂街景或密集人群，很难干净抠离背景并压住跨缝重心",
+      "想保住主体原本的彩色写实外观、原始背景，或深沉暗调严肃氛围的照片，下半会转为去色点阵与轻快粉彩拼贴",
+      "想要规整矢量平涂、对称满版铺满、不留页边距，或不要嫁接手绘小物与边角小涂鸦的需求",
+      "希望用规整印刷字代替黑色油画棒手账大字、在标题里写抒情感悟，或用到中文时写繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Ben-Day Cutout Collage",
+    "tagline": "Cuts your subject into a Ben-Day dot cutout with a hand-painted prop on a playful pastel collage.",
+    "look": "The upper half keeps the photograph in its true photographic look, leaving the subject, light and setting as they were shot. The lower half turns into a pop mixed-media collage on a warm-white ground, distilling the subject, cutting it cleanly from its background and grafting a hand-painted small prop onto it; monochrome Ben-Day dot photographic cutout work, dry-stroked oil pastel and thin watercolour washes layer together so the desaturated cutout and doodles collide across the graphic blocks, while hues shift with the photo, black and white anchor light-dark contrast, high-key pastels fill the base blocks and vivid pure hues accent locally, staying clean, translucent, light, cheerful and playful. An asymmetric layout pairs a left polka-dot frame-within-frame with a right offset fine-lined vertical-stripe tall block, resting visual weight on the subject straddling the seam to the right and counterweighting it with tiny scattered edge motifs; dense yet ordered, imagery and empty space stay roughly equal across the lower half, with clear, even page margins on every side and nothing touching the edge. Balancing the composition, a bold chunky scrapbook-jotting title sits centred inside the left white window, taken from a concrete object, action or place in the photo and drawn with the same black oil pastel in any language, using simplified characters when Chinese is used and avoiding sentimental reflections, giving a playful, lively handmade look.",
+    "traits": [
+      "Monochrome Ben-Day dot cutout",
+      "Grafted hand-painted prop and doodles",
+      "Dry oil pastel and thin watercolour",
+      "Left polka-dot frame, right stripe block",
+      "Warm-white pastels and vivid accents",
+      "Bold black oil-pastel scrapbook title"
+    ],
+    "good": [
+      "Single objects, toys, blooms or treats with clear outlines easy to cut out and pair with a painted prop: a toy robot, a swirl lollipop, a chrysanthemum, a glazed donut",
+      "Expressive portraits and lively pets that remain unmistakable in monochrome halftone: a puppy with its ears held up, someone holding a felt heart, a curled-up cat",
+      "Bright everyday moments with a concrete object, action or place to name: flying a kite at the beach, a swing ride against clouds, a red bicycle by a wall",
+      "Photos with fresh hues that feed a lively pastel-and-accent palette, even when a plain or messy background needs to be cut away"
+    ],
+    "poor": [
+      "Misty wide landscapes, dense crowds or cluttered streetscapes with no clear subject to cut cleanly away from the background",
+      "Requests to keep full-colour photographic realism, the original setting or a dark, sombre mood, since the lower half turns into a desaturated halftone cutout in a light playful collage",
+      "Requests for crisp smooth vector fills, a symmetrical edge-to-edge layout without page margins, or leaving out the grafted prop and edge doodles",
+      "Requests for neat typeset lettering instead of chunky black oil-pastel scrapbook writing, sentimental reflections as captions, or traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "網点切り抜きコラージュ",
+    "tagline": "写真の主体を白黒の網点切り抜きにして手描き小物を添え、暖かな白地のパステルコラージュに重ねます。",
+    "look": "上半分は元の写真そのままの自然な写りを残し、被写体や光、場の空気を撮られた通りに保ちます。下半分は暖かな白地に組むポップなミクストメディアコラージュになり、写真の主体を取り出して背景からすっきり切り抜き、手描きの小さな小物を組み合わせて、白黒の網点写真切り抜きにオイルパステルの乾いた擦れと薄塗りの水彩を重ねることで、無彩色の切り抜きと落書きが地色のブロック上でぶつかり合い、色相は写真に合わせて変わりながら白黒で明暗を締め、明るいパステルを地に敷いて純度の高い鮮やかな色を要所に差し、澄んだ軽やかさと茶目っ気を出します。左に入れ子の水玉枠、右にずらした細線の縦縞ブロックを配した非対称の版面で、境目をまたいでやや右寄りに置いた主体に重心を据えて隅の小さなモチーフで釣り合いを取り、下半分は密でありながら整って図版と余白がほぼ同じ分量に収まり、周囲に揃った余白を取って端には触れません。左の白い窓の中央には手帳の走り書きのような太い題字を同じ黒いオイルパステルで置いて全体を整え、写真に写る具体的な物や動作、場所から取って感想めいた言葉は避け、言語は自由で中国語を使う場合は簡体字とし、童心あふれる軽快な手仕事の味わいに仕上げます。",
+    "traits": [
+      "白黒の網点写真切り抜き",
+      "手描き小物の組み合わせと落書き",
+      "オイルパステルの擦れと薄塗り水彩",
+      "左の水玉枠と右の細縦縞ブロック",
+      "暖白地のパステルと鮮やかな差し色",
+      "左窓の黒いオイルパステル太字タイトル"
+    ],
+    "good": [
+      "輪郭がはっきりして背景から抜きやすく、手描き小物を添えやすい単体の物や食べ物：ロボットのおもちゃ、棒付きキャンディ、菊の花、ドーナツ",
+      "白黒の網点切り抜きにしても表情や動きがすぐ伝わる人物やペット：耳をつままれた子犬、ハートを口元に添える人、丸まって眠る猫",
+      "具体的な物・動き・場所をそのまま題にしやすい明るい日常の場面：海辺の凧揚げ、青空の下の空中ブランコ、壁際の赤い自転車",
+      "パステル地と鮮やかな差し色の手がかりになる彩りのある写真（背景が単調だったり雑然としていたりしても、背景を外して軽快なコラージュに仕立てます）"
+    ],
+    "poor": [
+      "切り抜く主役が定まらない霧の広い風景、人混み、要素が絡み合った街並み",
+      "被写体をフルカラーの写実のまま保ちたい場合や、元の背景・暗く重厚な雰囲気を残したい場合（下半分は無彩色の網点切り抜きと明るいパステルコラージュになります）",
+      "滑らかなベクター塗り、余白なしで端まで描く左右対称の構図、手描き小物や隅の落書きを省いた仕上がりを求める場合",
+      "黒いオイルパステルの手描き太字ではなく整った活字を使いたい、感想めいた文を載せたい、中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "망점 컷아웃 콜라주",
+    "tagline": "사진 속 주체를 흑백 망점 컷아웃으로 오려 손그림 소품을 붙이고, 따뜻한 흰 바탕의 파스텔 콜라주로 엮습니다.",
+    "look": "위쪽은 원래 사진 그대로의 자연스러운 촬영 느낌을 살려 피사체와 빛, 현장 분위기를 찍힌 모습대로 남깁니다. 아래쪽은 따뜻한 흰 바탕의 팝 믹스드미디어 콜라주로 바뀌어 사진의 주체를 추려 배경에서 깔끔하게 오려 낸 뒤 손그림 작은 소품을 덧붙이며, 흑백 사진 망점 컷아웃과 오일파스텔의 마른 문지름, 엷은 수채 번짐이 어우러져 색을 뺀 컷아웃과 낙서가 색면 블록 위에서 경쾌하게 맞부딪치고, 색상은 사진을 따르되 흑백이 명암의 뼈대를 잡고 밝은 파스텔로 바탕 블록을 채운 뒤 채도 높은 선명한 색으로 포인트를 주어 맑고 산뜻하며 장난스러운 분위기를 냅니다. 왼쪽의 겹쳐진 물방울 틀과 오른쪽으로 살짝 어긋난 가는 세로줄 긴 블록이 비대칭 판면을 이루고, 경계를 걸치며 오른쪽으로 기운 주체에 무게중심을 두어 가장자리 흩어진 작은 도형들로 균형을 맞추며, 아래쪽은 촘촘하면서도 질서 있게 그림과 글자, 여백이 비슷하게 어우러지고 둘레에 고른 여백을 두어 어느 요소도 가장자리에 닿지 않습니다. 왼쪽 흰 창 가운데에는 다이어리에 쓱 적은 듯 굵은 손글씨 제목을 같은 검은 오일파스텔로 그려 균형을 잡으며, 사진 속 구체적인 사물이나 동작, 장소에서 따오되 감상적인 문구는 쓰지 않고, 언어는 자유로우며 중국어를 쓸 때는 간체자로 적어 동심 어린 생동감 있는 수작업 감성을 완성합니다.",
+    "traits": [
+      "흑백 망점 사진 컷아웃",
+      "손그림 소품 결합과 낙서",
+      "오일파스텔 마른 문지름과 엷은 수채",
+      "왼쪽 물방울 틀과 오른쪽 세로줄 블록",
+      "따뜻한 흰 바탕 파스텔과 선명한 포인트",
+      "왼쪽 창 검은 오일파스텔 굵은 손글씨 제목"
+    ],
+    "good": [
+      "윤곽이 또렷해 배경에서 오려 내고 손그림 소품을 얹기 좋은 단일 사물과 간식: 장난감 로봇, 회오리 막대사탕, 분홍 국화, 도넛",
+      "흑백 망점 컷아웃으로 바뀌어도 표정이나 동작이 단번에 읽히는 인물과 반려동물: 귀를 잡힌 강아지, 입가에 하트를 든 사람, 웅크린 고양이",
+      "구체적인 사물이나 동작, 장소로 제목을 뽑기 좋은 경쾌한 일상 장면: 바닷가 연날리기, 구름 아래 회전 그네, 벽 앞 빨간 자전거",
+      "파스텔 바탕과 포인트 색을 이끌어 낼 색감이 살아 있는 사진(배경이 밋밋하거나 어수선해도 배경을 걷어내고 밝은 콜라주로 바꿉니다)"
+    ],
+    "poor": [
+      "깔끔하게 오려 낼 중심 주체가 없는 안개 낀 넓은 풍경, 복잡한 거리, 빼곡한 인파",
+      "주체의 원래 컬러 사진 질감이나 배경, 어둡고 진지한 분위기를 지키고 싶은 경우(아래쪽은 무채색 망점 컷아웃과 산뜻한 파스텔 콜라주가 됩니다)",
+      "매끈한 벡터 평칠, 여백 없이 끝까지 채운 대칭 구도, 손그림 소품과 가장자리 낙서를 뺀 구성을 원하는 경우",
+      "검은 오일파스텔 굵은 손글씨 대신 반듯한 인쇄 제목을 쓰거나, 감상적인 문구를 넣거나, 중국어를 번체자로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "كولاج القص النقطي",
+    "tagline": "يحوّل العنصر في صورتك إلى قصاصة نقطية بالأبيض والأسود مع أداة مرسومة باليد داخل كولاج باستيل مرح على أرضية بيضاء دافئة.",
+    "look": "يحفظ النصف العلوي الطابع الفوتوغرافي الحقيقي للصورة كما التُقطت، فيبقى العنصر والإضاءة والمشهد على حالهم. ويتحوّل النصف السفلي إلى كولاج بوب بوسائط مختلطة على أرضية بيضاء دافئة، يستخلص العنصر الرئيس ويقصّه بنظافة عن خلفيته ليركّب عليه أداة صغيرة مرسومة باليد، مع جمع القصاصة الفوتوغرافية النقطية بالأبيض والأسود بفرك الباستيل الزيتي الجاف وغسلات الألوان المائية الشفافة فتصطدم القصاصة منزوعة اللون بالخربشات فوق الكتل اللونية، بينما تتغيّر الألوان تبعاً للصورة ويثبّت الأبيض والأسود تباين الضوء والظل، وتملأ درجات الباستيل المضيئة الكتل الأساسية مع لمسات لونية نقية زاهية، لتبدو اللوحة نظيفة شفافة وخفيفة مبهجة ومرحة. ويجمع التكوين غير المتماثل بين إطار منقّط متداخل في اليسار وكتلة طولية مزاحة بخطوط عمودية رفيعة في اليمين، فيستقر الثقل البصري على العنصر الذي يعبر الفاصل نحو اليمين وتوازنه زخارف صغيرة متناثرة عند الأطراف، بكثافة منظّمة يتقارب فيها الرسم والكتابة مع الفراغ، مع هوامش واضحة ومتساوية من جميع الجهات لا يلامسها شيء. وتوازن اللوحةَ عبارةُ عنوان عريضة بطابع تدوين الدفاتر السريع تتوسط النافذة البيضاء اليسرى، مأخوذة من شيء أو فعل أو مكان محدد في الصورة ومرسومة بقلم الباستيل الزيتي الأسود نفسه، بأي لغة، وبالأحرف الصينية المبسطة عند استعمال الصينية ومن دون خواطر إنشائية، لتمنح العمل حساً يدوياً طفولياً مفعماً بالحيوية.",
+    "traits": [
+      "قصاصة فوتوغرافية نقطية بالأبيض والأسود",
+      "أداة مرسومة باليد ورسوم خربشة",
+      "باستيل زيتي جاف وغسلات مائية شفافة",
+      "إطار منقّط يساراً وكتلة خطوط عمودية يميناً",
+      "باستيل مضيء ولمسات زاهية على أبيض دافئ",
+      "عنوان عريض بباستيل زيتي أسود في النافذة اليسرى"
+    ],
+    "good": [
+      "أشياء يومية أو ألعاب أو زهور أو حلويات واضحة المحيط يسهل قصّها وتركيب أداة مرسومة عليها: روبوت لعبة، مصاصة حلزونية، زهرة أقحوان، دونات",
+      "بورتريهات معبّرة وحيوانات أليفة حيوية تظلّ واضحة الملامح في القصاصة النقطية الأحادية: جرو تُرفع أذناه، شخص يحمل قلباً أحمر، قطة مستلقية",
+      "لحظات يومية مشرقة يسهل اشتقاق عنوان ملموس لها من شيء أو فعل أو مكان: تطيير طائرة ورقية على الشاطئ، أرجوحة دوّارة تحت السحب، دراجة حمراء أمام جدار",
+      "صور ذات ألوان منعشة تلهم لوحة الباستيل واللمسات الزاهية حتى لو كانت الخلفية فوضوية أو عادية، إذ تُزال الخلفية تماماً لصالح الكولاج الدافئ"
+    ],
+    "poor": [
+      "المناظر الضبابية الواسعة أو الشوارع المزدحمة أو الحشود الكثيفة التي تفتقر إلى عنصر رئيس واضح يُقصّ بنظافة عن الخلفية",
+      "طلب الإبقاء على ألوان العنصر الواقعية أو الخلفية الأصلية أو الأجواء الداكنة الجادة، فالنصف السفلي يصير قصاصة نقطية منزوعة اللون داخل كولاج باستيل مرح",
+      "طلب تلوين متجهي أملس بلا ملمس يدوي، أو تكوين متماثل يمتد حتى الحواف بلا هوامش، أو حذف الأداة المرسومة وخربشات الأطراف",
+      "طلب خط مطبوع منتظم بدلاً من كتابة الباستيل الزيتي الأسود العريضة، أو كتابة خواطر وجدانية في العنوان، أو استعمال الصينية التقليدية"
+    ]
+  }
+}

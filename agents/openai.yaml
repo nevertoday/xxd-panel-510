@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 510"
+  short_description: "点阵抠像拼贴：把照片主体抠成黑白点阵剪贴并嫁接手绘小物，在暖白底上撞进圆点框、竖纹块与油画棒涂鸦"
+  default_prompt: "Use $xxd-panel-510 to turn my photo into Ben-Day Cutout Collage artwork."
